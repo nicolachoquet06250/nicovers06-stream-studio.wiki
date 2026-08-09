@@ -44,5 +44,5 @@ La version publiée correspond au contenu du fichier `version` à la racine du d
 ## Voir aussi
 
 - [Prise en main](Prise-en-main)
-- [Compatibilité Android et DeX](Compatibilite-Android-et-DeX)
+- [Compatibilité Android et DeX](Caméra-et-flou-d'arrière-plan)
 - [Compilation et releases](Compilation-et-releases)
