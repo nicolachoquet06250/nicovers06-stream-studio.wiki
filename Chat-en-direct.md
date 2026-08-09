@@ -52,7 +52,7 @@ Les jetons Twitch et YouTube restent uniquement en mémoire pendant la session. 
 
 ## Voir aussi
 
-- [Sécurité et confidentialité](Securite-et-confidentialite)
+- [Sécurité et confidentialité](Sécurité-et-confidentialité)
 - [Diffusion RTMP](Diffusion-RTMP)
-- [Dépannage](Depannage)
+- [Dépannage](Dépannage)
 
