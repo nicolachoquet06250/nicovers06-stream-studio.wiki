@@ -48,5 +48,5 @@ Une image sélectionnée est copiée dans le stockage interne de l’application
 ## Voir aussi
 
 - [Prise en main](Prise-en-main)
-- [Caméra et flou d’arrière-plan](Camera-et-flou-arriere-plan)
+- [Caméra et flou d’arrière-plan](Caméra-et-flou-d'arrière-plan)
 - [Architecture technique](Architecture-technique)
