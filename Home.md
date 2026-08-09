@@ -42,16 +42,16 @@ Cette documentation décrit la version **0.6.2**.
 
 - [Installation](Installation)
 - [Prise en main](Prise-en-main)
-- [Scènes et widgets](Scenes-et-widgets)
-- [Partage d’écran](Partage-ecran)
-- [Caméra et flou d’arrière-plan](Camera-et-flou-arriere-plan)
+- [Scènes et widgets](Scènes-et-Widgets)
+- [Partage d’écran](Partage-d'écran)
+- [Caméra et flou d’arrière-plan](Caméra-et-flou-d'arrière-plan)
 - [Chat en direct](Chat-en-direct)
 - [Diffusion RTMP](Diffusion-RTMP)
-- [Compatibilité Android et DeX](Compatibilite-Android-et-DeX)
+- [Compatibilité Android et DeX](Compatibilité-Android-et-DeX)
 - [Architecture technique](Architecture-technique)
 - [Compilation et releases](Compilation-et-releases)
-- [Sécurité et confidentialité](Securite-et-confidentialite)
-- [Dépannage](Depannage)
+- [Sécurité et confidentialité](Sécurité-et-confidentialité)
+- [Dépannage](Dépannage)
 - [Contribution](Contribution)
 
 ## Limites actuelles
