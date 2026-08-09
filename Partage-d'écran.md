@@ -41,6 +41,6 @@ Certaines applications bloquent volontairement la capture vidéo avec les mécan
 
 ## Voir aussi
 
-- [Compatibilité Android et DeX](Compatibilite-Android-et-DeX)
+- [Compatibilité Android et DeX](Compatibilité-Android-et-DeX)
 - [Diffusion RTMP](Diffusion-RTMP)
-- [Dépannage](Depannage)
+- [Dépannage](Dépannage)
