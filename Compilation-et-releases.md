@@ -103,5 +103,5 @@ Secrets attendus pour la signature :
 
 - [Architecture technique](Architecture-technique)
 - [Contribution](Contribution)
-- [Sécurité et confidentialité](Securite-et-confidentialite)
+- [Sécurité et confidentialité](Sécurité-et-confidentialité)
 
