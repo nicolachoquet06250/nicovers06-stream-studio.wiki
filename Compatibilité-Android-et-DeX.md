@@ -56,7 +56,7 @@ Un test sur appareil réel reste indispensable, particulièrement pour DeX, le f
 
 ## Voir aussi
 
-- [Partage d’écran](Partage-ecran)
-- [Caméra et flou d’arrière-plan](Camera-et-flou-arriere-plan)
-- [Dépannage](Depannage)
+- [Partage d’écran](Partage-d'écran)
+- [Caméra et flou d’arrière-plan](Caméra-et-flou-d'arrière-plan)
+- [Dépannage](Dépannage)
 
