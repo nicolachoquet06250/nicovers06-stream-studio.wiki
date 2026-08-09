@@ -1,6 +1,4 @@
----
-
-**Nicovers06 Stream Studio** · Documentation `v0.6.2`
+**Nicovers06 Stream Studio** · Documentation
 
 [Accueil](Home) · [Prise en main](Prise-en-main) · [Dépannage](Dépannage) · [Contribuer](Contribution) · [Dépôt GitHub](https://github.com/nicolachoquet06250/nicovers06-stream-studio) · [Releases](https://github.com/nicolachoquet06250/nicovers06-stream-studio/releases) · [Dernière version en téléchargement](https://github.com/nicolachoquet06250/nicovers06-stream-studio/releases/latest)
 
