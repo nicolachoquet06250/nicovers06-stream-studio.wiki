@@ -74,7 +74,7 @@ Reproduisez le problème puis interrompez la commande. Avant de partager le fich
 
 ## Voir aussi
 
-- [Compatibilité Android et DeX](Compatibilite-Android-et-DeX)
-- [Sécurité et confidentialité](Securite-et-confidentialite)
+- [Compatibilité Android et DeX](Compatibilité-Android-et-DeX)
+- [Sécurité et confidentialité](Sécurité-et-confidentialité)
 - [Contribution](Contribution)
 
