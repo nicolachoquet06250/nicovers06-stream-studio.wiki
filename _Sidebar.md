@@ -4,7 +4,7 @@
 - [[Installation]]
 - [[Prise en main|Prise-en-main]]
 - [[Scènes et Widgets|Scènes-et-Widgets]]
-- [[Partage d’écran|Partage-ecran]]
+- [[Partage d’écran|Partage-d'écran]]
 - [[Caméra et flou|Caméra-et-flou-d'arrière-plan]]
 - [[Chat en direct|Chat-en-direct]]
 - [[Diffusion RTMP|Diffusion-RTMP]]
