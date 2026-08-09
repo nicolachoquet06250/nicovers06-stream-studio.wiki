@@ -85,5 +85,5 @@ Le workflow ignore les builds de release si cette version correspond déjà au d
 
 - [Architecture technique](Architecture-technique)
 - [Compilation et releases](Compilation-et-releases)
-- [Sécurité et confidentialité](Securite-et-confidentialite)
+- [Sécurité et confidentialité](Sécurité-et-confidentialité)
 
