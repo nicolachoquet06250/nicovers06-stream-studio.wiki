@@ -68,5 +68,5 @@ La clé de stream et les jetons OAuth ne font jamais partie du JSON de scène.
 
 - [Compilation et releases](Compilation-et-releases)
 - [Contribution](Contribution)
-- [Sécurité et confidentialité](Securite-et-confidentialite)
+- [Sécurité et confidentialité](Sécurité-et-confidentialité)
 
