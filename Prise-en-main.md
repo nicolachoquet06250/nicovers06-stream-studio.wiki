@@ -58,7 +58,7 @@ Appuyez sur **Arrêter le stream**. La capture, l’encodage et la notification 
 
 ## Voir aussi
 
-- [Scènes et widgets](Scenes-et-widgets)
-- [Partage d’écran](Partage-ecran)
+- [Scènes et widgets](Scènes-et-Widgets)
+- [Partage d’écran](Partage-d'écran)
 - [Diffusion RTMP](Diffusion-RTMP)
-- [Dépannage](Depannage)
+- [Dépannage](Dépannage)
