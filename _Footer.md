@@ -1,4 +1,3 @@
-```markdown
 ---
 
 **Nicovers06 Stream Studio** · Documentation `v0.6.2`
@@ -7,4 +6,3 @@
 
 > Android 7.0+ · Kotlin · H.264/AAC · RTMP/RTMPS  
 > Une erreur dans la documentation ? [Ouvrir une issue](https://github.com/nicolachoquet06250/nicovers06-stream-studio/issues/new)
-```
