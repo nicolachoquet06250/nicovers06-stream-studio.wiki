@@ -11,6 +11,6 @@
 - [[Compatibilité Android et DeX|Compatibilité-Android-et-DeX]]
 - [[Architecture technique|Architecture-technique]]
 - [[Compilation et releases|Compilation-et-releases]]
-- [[Sécurité et confidentialité|Securité-et-confidentialité]]
+- [[Sécurité et confidentialité|Sécurité-et-confidentialité]]
 - [[Dépannage|Dépannage]]
 - [[Contribution]]
