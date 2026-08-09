@@ -46,7 +46,7 @@ Lorsque l’option est activée, le cadre conserve son ratio pendant le redimens
 
 ## Voir aussi
 
-- [Scènes et widgets](Scenes-et-widgets)
-- [Compatibilité Android et DeX](Compatibilite-Android-et-DeX)
-- [Dépannage](Depannage)
+- [Scènes et widgets](Scènes-et-Widgets)
+- [Compatibilité Android et DeX](Compatibilité-Android-et-DeX)
+- [Dépannage](Dépannage)
 
