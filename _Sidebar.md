@@ -5,7 +5,7 @@
 - [[Prise en main|Prise-en-main]]
 - [[Scènes et Widgets|Scènes-et-Widgets]]
 - [[Partage d’écran|Partage-ecran]]
-- [[Caméra et flou|Cam%C3%A9ra-et-flou-d'arri%C3%A8re%E2%80%90plan]]
+- [[Caméra et flou|Caméra-et-flou-d'arrière-plan]]
 - [[Chat en direct|Chat-en-direct]]
 - [[Diffusion RTMP|Diffusion-RTMP]]
 - [[Compatibilité Android et DeX|Compatibilite-Android-et-DeX]]
