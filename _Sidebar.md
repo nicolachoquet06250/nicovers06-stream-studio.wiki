@@ -3,7 +3,7 @@
 - [[Accueil|Home]]
 - [[Installation]]
 - [[Prise en main|Prise-en-main]]
-- [[Scènes et Widgets|Scenes-et-Widgets]]
+- [[Scènes et Widgets|Scènes-et-Widgets]]
 - [[Partage d’écran|Partage-ecran]]
 - [[Caméra et flou|Camera-et-flou-arriere-plan]]
 - [[Chat en direct|Chat-en-direct]]
