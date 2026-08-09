@@ -60,6 +60,6 @@ La diffusion fonctionne dans un service Android de premier plan. Une notificatio
 ## Voir aussi
 
 - [Prise en main](Prise-en-main)
-- [Partage d’écran](Partage-ecran)
-- [Sécurité et confidentialité](Securite-et-confidentialite)
-- [Dépannage](Depannage)
+- [Partage d’écran](PPartage-d'écran)
+- [Sécurité et confidentialité](Sécurité-et-confidentialité)
+- [Dépannage](Dépannage)
