@@ -25,7 +25,7 @@ L’URL fournie par le tableau de bord de la plateforme reste toujours la réfé
 | Fréquence audio | 44 100 Hz |
 | Débit audio | 128 000 bit/s |
 
-Ces paramètres sont fixes dans la version 0.6.2. Il n’existe pas encore de profils 480p, 1080p ou de débit adaptatif.
+Ces paramètres sont fixes dans la version 0.9.0. Il n’existe pas encore de profils 480p, 1080p ou de débit adaptatif.
 
 ## Préparer la connexion
 
@@ -44,6 +44,10 @@ Lorsque le microphone est actif, le pipeline utilise la source audio du micropho
 
 Lorsque le microphone est désactivé, une vraie piste AAC silencieuse est envoyée. Cette stratégie évite les incompatibilités de certains serveurs qui attendent toujours une piste audio.
 
+Lorsqu’un widget Média est en lecture, sa piste est décodée, convertie en PCM stéréo 44,1 kHz puis mélangée au microphone ou à la piste silencieuse avant l’encodage AAC. La sortie locale du lecteur est coupée pendant le direct afin d’éviter l’écho. Lecture et Pause restent disponibles pendant le stream et n’interrompent pas le microphone.
+
+Si la piste audio du fichier ne peut pas être décodée sur l’appareil, un avertissement est affiché et le stream continue avec le microphone ou le silence.
+
 ## États de diffusion
 
 - `PRÊT` : aucune diffusion active ;
@@ -60,6 +64,7 @@ La diffusion fonctionne dans un service Android de premier plan. Une notificatio
 ## Voir aussi
 
 - [Prise en main](Prise-en-main)
-- [Partage d’écran](PPartage-d'écran)
+- [Partage d’écran](Partage-d'écran)
+- [Widget Média](Widget-Média)
 - [Sécurité et confidentialité](Sécurité-et-confidentialité)
 - [Dépannage](Dépannage)

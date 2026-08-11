@@ -2,16 +2,19 @@
 
 Nicovers06 Stream Studio est un studio de streaming conçu exclusivement pour Android. Il permet de composer plusieurs scènes visuelles, de prévisualiser leur rendu puis de les diffuser vers Twitch, YouTube ou un serveur RTMP/RTMPS personnalisé.
 
-Cette documentation décrit la version **0.6.2**.
+Cette documentation décrit la version **0.9.0**.
 
 ## Fonctionnalités principales
 
 - création, sélection et suppression de scènes enregistrées localement ;
-- composition visuelle au format 16:9 avec widgets déplaçables et redimensionnables ;
+- composition visuelle au format 16:9 avec widgets déplaçables, redimensionnables, réordonnables, supprimables et réajoutables ;
 - partage de l’écran complet ou d’une application selon la version d’Android ;
 - caméra avant ou arrière avec orientation automatique et flou du décor en temps réel ;
 - microphone ou piste audio AAC silencieuse lorsqu’il est désactivé ;
 - images importées depuis le sélecteur Android ;
+- widgets 100 % natifs : minuteur, formes, arrière-plan, bandeau défilant, média vidéo, alertes, sondage/question et texte/lower third ;
+- widget Média avec cadrage `crop/cover`, orientation respectée, boucle, Lecture/Pause et son routé vers l’appareil en aperçu puis mélangé au stream ;
+- arrière-plan maintenu automatiquement sous tous les autres calques ;
 - chat de prévisualisation, chat Twitch IRC et chat YouTube Live ;
 - diffusion H.264/AAC vers une destination RTMP ou RTMPS ;
 - interface responsive adaptée au portrait, au paysage, aux tablettes et aux fenêtres Samsung DeX ;
@@ -43,6 +46,7 @@ Cette documentation décrit la version **0.6.2**.
 - [Installation](Installation)
 - [Prise en main](Prise-en-main)
 - [Scènes et widgets](Scènes-et-Widgets)
+- [Widget Média](Widget-Média)
 - [Partage d’écran](Partage-d'écran)
 - [Caméra et flou d’arrière-plan](Caméra-et-flou-d'arrière-plan)
 - [Chat en direct](Chat-en-direct)
@@ -56,4 +60,4 @@ Cette documentation décrit la version **0.6.2**.
 
 ## Limites actuelles
 
-Le flux OAuth n’est pas intégré à l’application : les éventuels jetons Twitch ou YouTube doivent être obtenus séparément puis collés dans les champs prévus. Les transitions de scènes, l’enregistrement local et les profils de qualité multiples ne sont pas encore disponibles.
+Le flux OAuth n’est pas intégré à l’application : les éventuels jetons Twitch ou YouTube doivent être obtenus séparément puis collés dans les champs prévus. Les alertes et sondages sont pilotés manuellement et ne sont pas encore connectés aux événements Twitch/YouTube. Les transitions de scènes, l’enregistrement local et les profils de qualité multiples ne sont pas encore disponibles.

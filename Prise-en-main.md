@@ -15,10 +15,11 @@ Utilisez le sélecteur supérieur pour changer de scène. Vous pouvez ensuite :
 - créer une nouvelle scène avec le bouton `+` ;
 - supprimer la scène active avec le bouton `×` ;
 - ajouter un widget depuis le menu **Ajouter un widget** ;
+- désactiver temporairement un widget avec son interrupteur ou le retirer avec **Supprimer ce widget** ;
 - déplacer ou redimensionner les cadres directement dans l’aperçu 16:9 ;
 - réordonner les widgets avec leur poignée dans le panneau latéral.
 
-L’application conserve toujours au moins une scène.
+Un widget supprimé disparaît de la scène et redevient disponible dans le menu d’ajout. L’application conserve toujours au moins une scène.
 
 ## 3. Configurer les sources
 
@@ -27,6 +28,8 @@ L’application conserve toujours au moins une scène.
 - **Microphone** : activez-le pour diffuser le son capté ou désactivez-le pour envoyer une piste silencieuse.
 - **Chat** : utilisez des messages de prévisualisation ou connectez le chat Twitch/YouTube.
 - **Image** : importez un fichier depuis le sélecteur Android puis placez-le dans la composition.
+- **Média** : importez une vidéo locale, choisissez la lecture en boucle si nécessaire et utilisez Lecture/Pause.
+- **Widgets natifs** : configurez un minuteur, une forme, un arrière-plan, un bandeau, une alerte, un sondage/question ou un texte/lower third selon le besoin.
 
 ## 4. Choisir la destination
 
@@ -50,7 +53,7 @@ Avant le démarrage, l’application vérifie :
 
 Appuyez sur **Lancer le stream**. Le statut passe successivement par `CONNEXION…` puis `EN DIRECT` lorsque le serveur accepte la connexion. Le débit montant est affiché pendant la diffusion.
 
-La configuration de la scène est verrouillée pendant le stream afin d’éviter une modification incohérente du pipeline actif.
+Les modifications structurelles de la scène sont verrouillées pendant le stream afin d’éviter une modification incohérente du pipeline actif. Les contrôles d’exécution du minuteur et des alertes, ainsi que Lecture/Pause du widget Média, restent disponibles pendant le direct.
 
 ## 6. Arrêter le stream
 
@@ -59,6 +62,7 @@ Appuyez sur **Arrêter le stream**. La capture, l’encodage et la notification 
 ## Voir aussi
 
 - [Scènes et widgets](Scènes-et-Widgets)
+- [Widget Média](Widget-Média)
 - [Partage d’écran](Partage-d'écran)
 - [Diffusion RTMP](Diffusion-RTMP)
 - [Dépannage](Dépannage)

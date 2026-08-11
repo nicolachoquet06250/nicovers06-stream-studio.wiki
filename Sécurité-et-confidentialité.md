@@ -27,7 +27,8 @@ L’application conserve :
 - les noms et configurations de scènes ;
 - les positions, tailles et options des widgets ;
 - les messages de chat de prévisualisation ;
-- les images importées dans le stockage interne de l’application.
+- les images importées dans le stockage interne de l’application ;
+- les vidéos importées pour le widget Média, ainsi que leur état de lecture, de boucle et de cadrage.
 
 Ces données ne contiennent ni clé de stream ni jeton OAuth. Une désinstallation supprime normalement les données locales, sous réserve des mécanismes de sauvegarde/restauration configurés par Android et l’appareil.
 
@@ -39,6 +40,8 @@ Ces données ne contiennent ni clé de stream ni jeton OAuth. Une désinstallati
 - La notification maintient visible le service de premier plan exigé par Android.
 
 L’application ne tente pas de contourner les contenus protégés contre la capture.
+
+Le son du widget Média est décodé depuis le fichier explicitement sélectionné. L’application ne capture pas globalement le son des autres applications ou du système.
 
 ## Réseau
 
@@ -56,4 +59,5 @@ RTMPS est préférable lorsqu’une plateforme le propose. RTMP non chiffré res
 
 - [Chat en direct](Chat-en-direct)
 - [Diffusion RTMP](Diffusion-RTMP)
+- [Widget Média](Widget-Média)
 - [Compilation et releases](Compilation-et-releases)

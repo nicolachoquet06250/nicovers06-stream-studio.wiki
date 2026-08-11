@@ -5,7 +5,7 @@ Nicovers06 Stream Studio fonctionne sur Android 7.0 ou une version plus récente
 ## Prérequis
 
 - Android 7.0 minimum, API 24 ;
-- espace libre suffisant pour l’APK et les images importées ;
+- espace libre suffisant pour l’APK, les images et les vidéos importées ;
 - caméra et microphone facultatifs, selon les widgets utilisés ;
 - connexion Internet pour la diffusion RTMP/RTMPS et le chat en direct.
 
@@ -35,14 +35,14 @@ Le refus de la caméra désactive son widget. Le refus du microphone empêche le
 
 ## Mettre à jour l’application
 
-Installez le nouvel APK signé par-dessus la version existante. Les scènes sont conservées dans les données locales de l’application. Une désinstallation efface normalement ces données ainsi que les images importées.
+Installez le nouvel APK signé par-dessus la version existante. Les scènes sont conservées dans les données locales de l’application. Une désinstallation efface normalement ces données ainsi que les images et vidéos importées.
 
 ## Vérifier la version
 
-La version publiée correspond au contenu du fichier `version` à la racine du dépôt et au tag GitHub associé. Cette page documente la version **0.6.2**.
+La version publiée correspond au contenu du fichier `version` à la racine du dépôt et au tag GitHub associé. Cette page documente la version **0.9.0**.
 
 ## Voir aussi
 
 - [Prise en main](Prise-en-main)
-- [Compatibilité Android et DeX](Caméra-et-flou-d'arrière-plan)
+- [Compatibilité Android et DeX](Compatibilité-Android-et-DeX)
 - [Compilation et releases](Compilation-et-releases)

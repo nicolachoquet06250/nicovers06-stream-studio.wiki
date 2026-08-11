@@ -50,13 +50,14 @@ Samsung, Google et les autres fabricants peuvent personnaliser :
 - la disponibilité du partage d’application ;
 - la gestion du mode multifenêtre ;
 - les optimisations de batterie ;
-- les profils caméra et H.264.
+- les profils caméra et H.264 ;
+- les conteneurs et codecs vidéo/audio lisibles par le widget Média.
 
-Un test sur appareil réel reste indispensable, particulièrement pour DeX, le flou du décor et l’encodage matériel.
+Un test sur appareil réel reste indispensable, particulièrement pour DeX, le flou du décor, l’encodage matériel et la lecture des médias locaux. En aperçu, le son du média suit la sortie multimédia choisie par Android, y compris un casque, le Bluetooth ou la sortie DeX.
 
 ## Voir aussi
 
 - [Partage d’écran](Partage-d'écran)
 - [Caméra et flou d’arrière-plan](Caméra-et-flou-d'arrière-plan)
+- [Widget Média](Widget-Média)
 - [Dépannage](Dépannage)
-

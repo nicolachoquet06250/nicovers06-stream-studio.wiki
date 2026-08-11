@@ -20,6 +20,8 @@ Cette page décrit la compilation locale et le workflow GitHub Actions de Nicove
 | minSdk | 24 |
 | Java | 17 |
 
+Le wrapper Gradle officiel (`gradlew`, `gradlew.bat` et `gradle/wrapper/*`) est versionné dans le dépôt. Il doit rester présent : GitHub Actions et l’autobuild CodeQL l’utilisent directement.
+
 ## Compiler l’APK debug
 
 Sous Linux ou macOS :
@@ -56,7 +58,13 @@ Malgré son nom, cette cible construit l’APK debug ; elle ne l’installe pas 
 ./gradlew :app:lintDebug
 ```
 
-Les tests actuels couvrent notamment les seuils de compatibilité Android et les gardes de cycle de vie utilisées lors des redimensionnements.
+Les tests actuels couvrent notamment :
+
+- les seuils de compatibilité Android ;
+- les gardes de cycle de vie utilisées lors des redimensionnements ;
+- les limites d’instances, l’ordre de l’arrière-plan et la suppression/réintégration des widgets ;
+- le cadrage `crop/cover`, le ratio et l’orientation des médias ;
+- la conversion, le rééchantillonnage et le mélange PCM du son des médias.
 
 ## Compiler l’APK release
 
@@ -77,7 +85,7 @@ La signature de production est effectuée par GitHub Actions avec un keystore re
 Le fichier `version` à la racine contient uniquement la version, par exemple :
 
 ```text
-0.6.2
+0.9.0
 ```
 
 Le workflow compare cette valeur au tag Git le plus récent. Si les deux sont identiques, les builds d’APK et la création de release sont ignorés, tandis que les tests unitaires continuent de s’exécuter.
@@ -99,9 +107,17 @@ Secrets attendus pour la signature :
 - `KEYSTORE_PASS` ;
 - `KEY_PASS`.
 
+## Analyse CodeQL
+
+Le workflow `.github/workflows/codeql.yml` analyse :
+
+- les workflows GitHub Actions en mode sans build ;
+- le code Java/Kotlin avec l’autobuild CodeQL.
+
+Il s’exécute sur les pushes et pull requests visant `main`, ainsi que chaque mercredi à `09:24` UTC. Le job requiert le wrapper Gradle officiel pour reconstruire le projet Kotlin ; supprimer `gradle/wrapper/gradle-wrapper.properties` ferait échouer l’autobuild.
+
 ## Voir aussi
 
 - [Architecture technique](Architecture-technique)
 - [Contribution](Contribution)
 - [Sécurité et confidentialité](Sécurité-et-confidentialité)
-

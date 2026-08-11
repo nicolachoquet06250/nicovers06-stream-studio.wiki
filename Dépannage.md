@@ -24,6 +24,12 @@ Une autorisation MediaProjection est liée à une session Android. Après l’ar
 - fermez les autres applications utilisant la caméra ;
 - redémarrez l’application si CameraX n’a plus accès au capteur.
 
+## « Autorisation caméra manquante » apparaît alors que la caméra fonctionne
+
+Ce faux avertissement au démarrage a été corrigé dans la version 0.7.6. Utilisez la version 0.7.6 ou plus récente. Dans la version actuelle, l’Activity attend le résultat de la permission avant de demander au service d’ouvrir la caméra.
+
+Si le message persiste en 0.9.0, vérifiez l’autorisation dans les paramètres Android puis joignez un logcat au rapport.
+
 ## La caméra est tournée ou à l’envers
 
 La version 0.6.2 tient compte des rotations à 90° et 180°. Si le problème persiste, notez le modèle exact, la version Android, la version One UI, la caméra utilisée et l’orientation physique avant d’ouvrir un rapport.
@@ -39,6 +45,33 @@ Les protections introduites à partir de la version 0.6.1 invalident les ancienn
 ## Les barres Android recouvrent l’interface
 
 La version 0.6.2 active le mode immersif et applique les insets de sécurité. En fenêtre DeX, la barre de titre peut rester imposée par le système ; l’application doit réduire sa zone utile au lieu de passer dessous.
+
+## Le média est importé mais ne peut pas être préparé
+
+- vérifiez que le fichier est une vidéo locale lisible et ne dépasse pas 512 Mio ;
+- testez sa lecture dans une application vidéo Android sur le même appareil ;
+- rappelez-vous que l’extension `.mp4` ne garantit pas la présence de codecs compatibles ;
+- réencodez de préférence la vidéo en MP4 avec vidéo H.264/AVC et audio AAC ;
+- supprimez le widget, ajoutez-le à nouveau puis réimportez le fichier.
+
+La préparation et la détection des métadonnées ont été renforcées à partir de la version 0.7.1.
+
+## La vidéo du widget Média est tournée ou à l’envers
+
+La rotation déclarée dans les métadonnées est prise en compte depuis la version 0.7.4. Vérifiez que vous utilisez une version récente, puis testez le fichier dans les deux orientations de l’appareil. Si le défaut persiste, indiquez le codec, les dimensions et la rotation du fichier.
+
+## La vidéo se déforme lorsque « Garder le ratio » est désactivé
+
+Depuis la version 0.7.3, l’image du média est toujours croppée en `cover` et ne doit jamais être étirée. Désactiver **Garder le ratio** libère uniquement le ratio du cadre. Mettez l’application à jour si la vidéo se déforme encore.
+
+## Le widget Média n’a pas de son
+
+- en aperçu, vérifiez le volume multimédia Android et la sortie active — haut-parleur, casque, Bluetooth ou DeX ;
+- pendant le stream, le son local est volontairement coupé et la piste du fichier est mélangée dans l’AAC du direct ;
+- vérifiez que le fichier contient bien une piste audio lisible ;
+- essayez un MP4 H.264 avec audio AAC si un avertissement de décodage apparaît.
+
+Le routage aperçu/stream est disponible depuis la version 0.7.5. Si le décodage audio échoue, le direct continue avec le microphone ou une piste silencieuse.
 
 ## La connexion RTMP échoue
 
@@ -75,6 +108,6 @@ Reproduisez le problème puis interrompez la commande. Avant de partager le fich
 ## Voir aussi
 
 - [Compatibilité Android et DeX](Compatibilité-Android-et-DeX)
+- [Widget Média](Widget-Média)
 - [Sécurité et confidentialité](Sécurité-et-confidentialité)
 - [Contribution](Contribution)
-

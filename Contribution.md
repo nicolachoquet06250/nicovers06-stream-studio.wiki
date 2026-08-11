@@ -42,13 +42,16 @@ Une nouvelle source doit généralement intégrer :
 
 1. un type et un module dans le catalogue `WidgetModules` ;
 2. son modèle et sa sérialisation dans `StreamScene` ;
-3. les contrôles View/XML dans `MainActivity` ;
+3. les contrôles View/XML dans `MainActivity` ou `NativeWidgetControlView` ;
 4. son cadre normalisé s’il est visuel ;
-5. un renderer ou pipeline de surface dans `stream` ;
+5. un renderer Canvas ou un pipeline de surface dans `stream` ;
 6. son filtre dans l’ordre de composition du `StreamService` ;
-7. les fallbacks pour les scènes enregistrées avec une ancienne version.
+7. sa suppression, le nettoyage des fichiers internes éventuels et son retour dans le catalogue ;
+8. les fallbacks pour les scènes enregistrées avec une ancienne version.
 
-Le paramètre **Garder le ratio** doit suivre le contrat `crop/cover` documenté dans [Scènes et widgets](Scenes-et-widgets).
+Le paramètre **Garder le ratio** doit suivre le contrat `crop/cover` documenté dans [Scènes et widgets](Scènes-et-Widgets). Pour Image et Média, le contenu reste toujours croppé sans déformation ; le switch ne contrôle que le ratio du cadre.
+
+L’arrière-plan doit rester le dernier élément de l’ordre avant-vers-arrière. Pour les widgets historiques, ne confondez pas l’état de présence avec l’état activé : un widget désactivé reste dans la scène, tandis qu’un widget supprimé redevient ajoutable.
 
 ## Validation locale
 
@@ -59,6 +62,8 @@ Le paramètre **Garder le ratio** doit suivre le contrat `crop/cover` documenté
 ```
 
 Testez également sur un appareil réel lorsque le changement concerne CameraX, MediaProjection, l’encodage H.264, les permissions ou Samsung DeX.
+
+Le workflow CodeQL analyse également Java/Kotlin et les workflows GitHub Actions. Toute modification du build doit conserver le wrapper Gradle officiel fonctionnel pour l’autobuild.
 
 ## Version et release
 
@@ -84,6 +89,6 @@ Le workflow ignore les builds de release si cette version correspond déjà au d
 ## Voir aussi
 
 - [Architecture technique](Architecture-technique)
+- [Widget Média](Widget-Média)
 - [Compilation et releases](Compilation-et-releases)
 - [Sécurité et confidentialité](Sécurité-et-confidentialité)
-
